@@ -59,7 +59,7 @@
 
 * As a logged in user, I want to be able to update a class that I already have created.
   * While on my ``/dashboard/:classId`` page:
-    * I can click a button that will show an input 
+    * I can click a button that will show an input area
       * So that I can update information about the class
 
 * As a logged in user, I want to be able to delete a class that I have created.
@@ -69,4 +69,58 @@
 
 ## Decks
 
+* As a logged in user, I want to be able to create a deck. 
+  * While on my ``/dashboard/:classId`` page:
+    * I can click on a button that will bring up a modal that contains a form
+      * So that I can create a deck that is associated with a specific class
 
+* As a logged in user, I want to be able to read my decks associated with a class.
+  * While on my ``/dashboard/:classId`` page:
+    * I view a list that contains different decks that are associated with a specific class.
+      * So that I can easily access and navigate between the different decks associated with my class.
+
+* As a logged in user, I want to be able to view a specific deck.
+  * While on the ``/dashboard/:classId/decks/:deckId`` page:
+    * I can view details about a deck
+      * So that I know what the deck is about
+    * I can view cards associated with this deck
+      * So that I can interact with the cards associated with the deck
+
+
+* As a logged in user, I want to be able to update a deck that I already have created.
+  * While on my ``/dashboard/:classId/decks/:deckId`` page:
+    * I can click a button that will show an input area
+      * So that I can update information about the deck
+
+* As a logged in user, I want to be able to delete a deck that I have created.
+  * While on my ``/dashboard/:classId/decks/:deckId`` page:
+    * I can click a button that will give me the option to delete a deck
+      * So that I can delete a deck that I no longer need
+
+## Cards
+* As a logged in user, I want to be able to create a card.
+  * While on my ``/dashboard/:classId/decks/:deckId`` page:
+    * I can click a button that will bring me to a page that will allow me to fill out a form
+      * So that I can create a card to be associated with this deck
+
+* As a logged in user, I want to be able to view my cards.
+  * While on my ``/dashboard/:classId/decks/:deckId/cards`` page:
+    * I am provided a list of all the cards associated with a deck
+      * So that I can view all of the cards associated with the deck
+
+* As a logged in user, I want to be able to study my cards.
+  *While on a ``/:deckId/study`` page:
+    * I am able to view the cards associated with the deck one by one without the answer
+      *So that I can study
+    * I am able to click a button to reveal the answer
+      *So that I am able to know whether or not I got the answer correct
+
+* As a logged in user, I want to be able to update my cards.
+  *While on my ``/dashboard/:classId/decks/:deckId/cards`` page:
+    * I am able to click on a card and update the card information from there
+      * So that I can update any questions/answers on that card
+
+* As a logged in user, I want to be able to delete a card.
+  *While on my ``/dashboard/:classId/decks/:deckId/cards`` page:
+    * I am able to click on a button next to a specific card that will give me the option to delete the card
+      * So that I can delete a card that I no longer need
