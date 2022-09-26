@@ -35,5 +35,38 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to the splash page.
       * So that I can easily log out to keep my information secure.
+
+## Classes
+* As a logged in user, I want to be able to create a class. 
+  * While on my ``/dashboard`` page:
+    * I can open up my dashboard where there will be able button to create my class
+      * So that I can organize my decks
+
+* As a logged in user, I want to be able to read my classes.
+  * While on my ``/dashboard`` page:
+    * I can open up my dashboard where I will be able to see all the classes that I have created.
+      * So that I can easily access and navigate between my different classes.
+
+* As a logged in user, I want to be able to view a specific class.
+  * While on the ``/dashboard/:classId`` page:
+    * I can view details about a class
+      * So that I know what the class is about
+    * I can view decks associated with this class
+      * So that I can interact with a specific deck
+
+
+* As a logged in user, I want to be able to update a class that I already have created.
+  * While on my ``/dashboard/:classId`` page:
+    * I can click a button that will show an input 
+      * So that I can update information about the class
+
+* As a logged in user, I want to be able to delete a class that I have created.
+  * While on my ``/dashboard/:classId`` page:
+    * I can click a button that will give me the option to delete a class
+      * So that I can delete a class that I no longer need
+
+## Decks
+
+
