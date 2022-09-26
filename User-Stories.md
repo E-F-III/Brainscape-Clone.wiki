@@ -1,4 +1,4 @@
-#User Stories
+# User Stories
 
 ## Users
 
@@ -109,18 +109,18 @@
       * So that I can view all of the cards associated with the deck
 
 * As a logged in user, I want to be able to study my cards.
-  *While on a ``/:deckId/study`` page:
+  * While on a ``/:deckId/study`` page:
     * I am able to view the cards associated with the deck one by one without the answer
       *So that I can study
     * I am able to click a button to reveal the answer
       *So that I am able to know whether or not I got the answer correct
 
 * As a logged in user, I want to be able to update my cards.
-  *While on my ``/dashboard/:classId/decks/:deckId/cards`` page:
+  * While on my ``/dashboard/:classId/decks/:deckId/cards`` page:
     * I am able to click on a card and update the card information from there
       * So that I can update any questions/answers on that card
 
 * As a logged in user, I want to be able to delete a card.
-  *While on my ``/dashboard/:classId/decks/:deckId/cards`` page:
+  * While on my ``/dashboard/:classId/decks/:deckId/cards`` page:
     * I am able to click on a button next to a specific card that will give me the option to delete the card
       * So that I can delete a card that I no longer need
