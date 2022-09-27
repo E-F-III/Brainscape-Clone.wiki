@@ -481,6 +481,7 @@ user's information.
     ```json
     {
         "id": 1,
+        "classId": 1,
         "ownerId": 1,
         "title": "Example deck",
         "purpose": null
