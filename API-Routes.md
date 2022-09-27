@@ -463,6 +463,7 @@ user's information.
 
 ### Create a deck for a class specified by id
 * Require Authentication: True
+* Require proper authorization: Class must belong to the current user
 * Request
   * Method: POST
   * URL: /api/classes/:classId/decks
@@ -684,6 +685,7 @@ user's information.
 ### Create a card for a deck specified by id
 
 * Require Authentication: True
+* Require proper authorization: Deck must belong to the current user
 * Request
   * Method: POST
   * URL: /api/decks/:deckId/cards
