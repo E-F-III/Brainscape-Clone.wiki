@@ -194,3 +194,30 @@ user's information.
       }
     }
     ```
+
+## Classes
+
+### Get all classes
+### Get all classes of current user
+### Get details of a class by id
+### Create a class
+### Update a class by id
+### Delete a class by id
+
+## Decks
+
+### Get all decks of a class by id
+### Get all decks of current user
+### Get details of a deck by id
+### Create a deck
+### Update a deck by id
+### Delete a deck by id
+
+## Cards
+
+### Get all cards of a deck by id
+### Get all cards of current user
+### Get details of a card by id
+### Create a card
+### Update a card by id
+### Delete a card by id
