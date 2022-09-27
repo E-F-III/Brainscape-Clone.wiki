@@ -202,7 +202,40 @@ user's information.
 ### Get details of a class by id
 ### Create a class
 ### Update a class by id
+
 ### Delete a class by id
+* Require Authentication: true
+* Require proper authorization: Class must belong to the current user
+* Request
+  * Method: DELETE
+  * URL: /api/class/:classId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+
+* Error response: Couldn't find a class with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Class couldn't be found",
+      "statusCode": 404
+    }
+    ```
 
 ## Decks
 
@@ -211,7 +244,40 @@ user's information.
 ### Get details of a deck by id
 ### Create a deck
 ### Update a deck by id
+
 ### Delete a deck by id
+* Require Authentication: true
+* Require proper authorization: Deck must belong to the current user
+* Request
+  * Method: DELETE
+  * URL: /api/deck/:deckId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+
+* Error response: Couldn't find a deck with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Deck couldn't be found",
+      "statusCode": 404
+    }
+    ```
 
 ## Cards
 
@@ -220,4 +286,37 @@ user's information.
 ### Get details of a card by id
 ### Create a card
 ### Update a card by id
+
 ### Delete a card by id
+* Require Authentication: true
+* Require proper authorization: Card must belong to the current user
+* Request
+  * Method: DELETE
+  * URL: /api/cards/:cardId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+
+* Error response: Couldn't find a card with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Card couldn't be found",
+      "statusCode": 404
+    }
+    ```
